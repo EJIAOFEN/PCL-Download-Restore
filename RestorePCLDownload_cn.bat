@@ -4,7 +4,7 @@ setlocal
 set "CFG=%APPDATA%\PCL\config.json"
 
 echo PCL下载功能恢复
-echo By EJIAOFEN
+echo https://github.com/EJIAOFEN/PCL-Download-Restore/
 
 if not exist "%CFG%" (
     echo [错误] 未找到配置文件：%CFG%

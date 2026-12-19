@@ -3,7 +3,7 @@ setlocal
 set "CFG=%APPDATA%\PCL\config.json"
 
 echo PCL Download Restore
-echo By EJIAOFEN
+echo https://github.com/EJIAOFEN/PCL-Download-Restore/
 
 if not exist "%CFG%" (
     echo [ERROR] Config file not found: %CFG%
