@@ -20,3 +20,5 @@ if errorlevel 1 (
     exit /b 1
 )
 pause
+
+rem Invoke PowerShell to add a specific DeveloperKey to %APPDATA%\PCL\config.json, causing PCL to enter a specific mode in which the download function is available.

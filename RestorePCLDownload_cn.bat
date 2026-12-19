@@ -22,3 +22,5 @@ if errorlevel 1 (
 )
 echo 请按任意键继续. . .
 pause >nul
+
+rem 唤起Powershell并对%APPDATA%\PCL\config.json添加特定DeveloperKey以使PCL进入特定模式，此时的PCL包含下载功能。
