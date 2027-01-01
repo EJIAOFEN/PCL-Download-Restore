@@ -10,7 +10,7 @@
 
 唤起**Powershell**并对`%APPDATA%\PCL\config.json`添加特定`DeveloperKey`以使PCL进入特定模式，此时的PCL包含下载功能。
 
-## 当前局势
+## 可用性
 
 此脚本适用于PCL版本`2.99.0.0`至`2.99.1.1`。
 
